@@ -1,0 +1,44 @@
+.ContainerChulangano {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 18px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ContainerChulangano:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.12);
+}
+
+.ContainerChulangano img {
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  display: block;
+  background: #f8fafc;
+}
+
+.InfoContainer {
+  padding: 18px;
+  display: grid;
+  gap: 10px;
+}
+
+.InfoContainer h2 {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #111827;
+}
+
+.InfoContainer p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
